@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body{
+      overflow-x: hidden;
+    }
+    .price-old{
+      text-decoration: line-through;
+      color:#999;
+      font-size:14px;
+    }
+    .qty-box{
+      border:2px solid #8b5a2b;
+      border-radius:30px;
+      padding:6px 12px;
+      width:110px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    .qty-box button{
+      border:none;
+      background:none;
+      font-size:18px;
+    }
+    .btn-cart{
+      background:#111;
+      color:#fff;
+      border-radius:40px;
+      padding:14px;
+      width:100%;
+    }
+    .btn-buy{
+      background:#8b5a2b;
+      color:#fff;
+      border-radius:40px;
+      padding:14px;
+      width:100%;
+    }
+    .info-box{
+      background:#e5e5e5;
+      border-radius:10px;
+      padding:15px;
+    }
+
+
+::-webkit-scrollbar {
+  width: 10px;   /* mota same rehne do */
+}
+
+/* scrollbar background */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* scrollbar handle (jo pakarte ho) */
+::-webkit-scrollbar-thumb {
+  background: #8b5a2b;   /* yahan apna color */
+  border-radius: 10px;
+}
+
+/* hover par thora dark */
+::-webkit-scrollbar-thumb:hover {
+  background: #6f451f;
+}
+
+
+
+
+
+
+
+
+
+
+
+  </style>
+</head>
+
+<body>
+
+<div class="container my-5">
+  <div class="row g-5 align-items-start">
+
+    <!-- LEFT IMAGE -->
+    <div class="col-lg-6">
+      <img id="productImage"
+           src="https://bilalmarth7.pk/cdn/shop/files/2_11zon_d6bd4e04-9c09-4941-b472-90c5f98fc109.webp"
+           class="img-fluid rounded-4 w-100"
+           alt="Product Image">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="col-lg-6">
+
+      <h2 class="fw-bold mb-1">Oud By BM7</h2>
+
+      <div class="d-flex align-items-center gap-2 mb-2">
+        <div class="text-warning">
+          ★ ★ ★ ★ ★
+        </div>
+        <small class="text-muted">4.7 (33 reviews)</small>
+      </div>
+
+      <div class="mb-3">
+        <span class="fw-bold fs-4 text-danger">Rs. 4,149.00</span><br>
+        <span class="price-old">Rs. 4,800.00</span>
+      </div>
+
+      <p class="text-success fw-semibold">
+        ● 356,594 People are viewing right now
+      </p>
+
+      <p class="fw-bold text-primary">FREE SHIPPING OVER RS. 10,000</p>
+
+      <p class="text-success mb-1">
+        <i class="bi bi-truck"></i> Fast shipping Straight to Your Doorstep
+      </p>
+
+      <p class="mb-3">
+        Courier Companies:
+        <strong>PostEx</strong>,
+        <strong>Leopards</strong>,
+        <strong>AHL</strong>
+      </p>
+
+      <span class="badge bg-success mb-4">Safe payments · Secure privacy</span>
+
+      <!-- QTY + ADD TO CART -->
+      <div class="d-flex gap-3 my-4">
+
+        <div class="qty-box">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+        </div>
+
+        <button class="btn btn-cart">Add to cart</button>
+      </div>
+
+      <button class="btn btn-buy mb-4">Buy it now</button>
+
+      <div class="info-box d-flex justify-content-between align-items-center">
+        <div>
+          <i class="bi bi-check-circle-fill text-success"></i>
+          Pickup available at Lahore <br>
+          <small>Usually ready in 24 hours</small>
+        </div>
+        <a href="#" class="fw-bold text-dark text-decoration-underline">View store information</a>
+      </div>
+
+      <ul class="mt-4">
+        <li>Enhanced with 14 ingredients for long-lasting performance</li>
+        <li>Food-grade alcohol – skin safe</li>
+        <li>Lasting performance up to 24 hours</li>
+        <li>Size: 50ml Bottle</li>
+      </ul>
+
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

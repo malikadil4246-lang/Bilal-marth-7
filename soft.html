@@ -1,0 +1,1164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signature Soft Cotton-Bilal Marth 7</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://bilalmarth7.pk/cdn/shop/files/Asset_2_2x_26018d3b-ab0e-415d-abf1-168e584b0ee4.png?v=1752994376"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kedebideri:wght@400;500;600;700;800;900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      #cart-count {
+        font-size: 10px;
+        padding: 3px 5px;
+        min-width: 18px;
+        height: 18px;
+        line-height: 12px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        font-family: "Oswald", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      .filter-btn {
+        background: #8b5a1f; /* brown shade */
+        color: #fff;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 50px;
+        font-size: 14px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        transition: 0.3s ease;
+      }
+
+      .filter-btn i {
+        font-size: 16px;
+      }
+
+      .filter-btn:hover {
+        background: #6f4517;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+      }
+
+      .bg-brown {
+        background-color: #8a4f1d;
+      }
+
+      .collection-card {
+        border-radius: 22px;
+        overflow: hidden;
+        background: #fff;
+        transition: 0.4s ease;
+        cursor: pointer;
+      }
+
+      .collection-card img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+      }
+
+      .collection-card:hover {
+        transform: translateY(-6px);
+      }
+
+      .card-text {
+        padding: 14px;
+        text-align: center;
+      }
+
+      .card-text h6 {
+        margin: 0;
+        font-weight: 600;
+      }
+
+      .card-text span {
+        font-size: 14px;
+        color: #777;
+      }
+
+      ::-webkit-scrollbar {
+        width: 10px; /* mota same rehne do */
+      }
+
+      /* scrollbar background */
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+
+      /* scrollbar handle (jo pakarte ho) */
+      ::-webkit-scrollbar-thumb {
+        background: #8b5a2b; /* yahan apna color */
+        border-radius: 10px;
+      }
+
+      /* hover par thora dark */
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6f451f;
+      }
+
+      h1 {
+        padding: 0 0 30px;
+      }
+      a:hover {
+        text-decoration: none;
+      }
+      .product-grid {
+        font-family: "Raleway", sans-serif;
+        text-align: center;
+        overflow: hidden;
+      }
+      .product-grid .product-image {
+        overflow: hidden;
+        position: relative;
+      }
+      .product-grid .product-image a.image {
+        display: block;
+      }
+      .product-grid .product-image img {
+        width: 100%;
+      }
+      .product-image .pic-1 {
+        transition: all 0.5s ease 0s;
+      }
+      .product-grid:hover .product-image .pic-1 {
+        transform: translateX(100%);
+      }
+      .product-image .pic-2 {
+        width: 100%;
+        height: 100%;
+        transform: translateX(-100%);
+        position: absolute;
+        left: 0;
+        top: 0;
+        transition: all 0.5s ease 0s;
+      }
+      .product-grid:hover .product-image .pic-2 {
+        transform: translateX(0);
+      }
+      .product-grid .product-sale-label {
+        color: #fff;
+        background-color: #ff0505;
+        font-size: 13px;
+        font-weight: 600;
+        text-transform: uppercase;
+        padding: 4px 10px 3px;
+        position: absolute;
+        left: 0;
+        top: 0;
+        transition: all 0.3s ease 0s;
+      }
+      .product-grid .product-content {
+        background: #fff;
+        padding: 15px;
+        position: relative;
+      }
+      .product-grid .title {
+        font-family: "Oswald", sans-serif;
+        font-size: 18px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin: 0 0 7px;
+        transition: 0.2s all ease;
+        transition-delay: 0.08s;
+      }
+      .product-grid .title a {
+        color: #191919;
+        transition: all 0.3s ease 0s;
+      }
+      .product-grid .title a:hover {
+        color: #191919;
+      }
+      .product-grid .price {
+        color: #ff0505;
+        font-size: 18px;
+        font-weight: 500;
+        margin-bottom: 2px;
+        transition: 0.2s all ease;
+        transition-delay: 0.1s;
+      }
+      .product-grid .price span {
+        color: #7e7e7e;
+        font-size: 14px;
+        font-weight: 400;
+      }
+      .product-grid .rating {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        transition: 0.2s all ease;
+        transition-delay: 0.16s;
+      }
+      .product-grid .rating li {
+        color: #ff0505;
+        font-size: 12px;
+        display: inline-block;
+      }
+      .product-grid .rating li.disable {
+        color: #999;
+      }
+      .product-grid:hover .title,
+      .product-grid:hover .price,
+      .product-grid:hover .rating {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      .product-grid .add-cart {
+        color: #fff;
+        background: #ff0505;
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        width: calc(100% - 25px);
+        padding: 9px 5px 8px;
+        display: block;
+        transform: translateX(-50%);
+        position: absolute;
+        bottom: -40px;
+        left: 50%;
+        transition: all 0.25s ease 0s;
+      }
+      .product-grid .add-cart:hover {
+        background-color: #191919;
+      }
+      .product-grid:hover .add-cart {
+        transform: translateX(-50%) translateY(-200%);
+        transition-delay: 0.2s;
+      }
+      @media screen and (max-width: 990px) {
+        .product-grid {
+          margin-bottom: 30px;
+        }
+      }
+
+      #productSlider {
+        position: relative;
+      }
+
+      .custom-arrow {
+        width: 45px;
+        height: 45px;
+        background: rgba(0, 0, 0, 0.6);
+        border-radius: 50%;
+        top: 40%;
+        transform: translateY(-50%);
+        opacity: 1;
+      }
+
+      .carousel-control-prev {
+        left: -15px;
+      }
+
+      .carousel-control-next {
+        right: -15px;
+      }
+
+      .carousel-control-prev-icon,
+      .carousel-control-next-icon {
+        filter: invert(1);
+      }
+
+      .unstitch-section {
+        background:
+          linear-gradient(to right, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.3)),
+          url("https://bilalmarth7.pk/cdn/shop/files/Beige_Aesthetic_Fashion_Clothing_Collection_Medium_Banner_900_x_600_mm_2f808bd4-a066-4e45-8985-a85cf01a8e26_11zon.webp?v=1768398134&width=1400")
+            center/cover no-repeat;
+        min-height: 100vh;
+      }
+
+      .fabric-card {
+        background: transparent;
+        position: relative;
+      }
+
+      .fabric-card h6 {
+        font-size: 14px;
+        margin-bottom: 4px;
+      }
+
+      .fabric-card .price {
+        color: #ff4d4d;
+        font-weight: 600;
+        margin-bottom: 2px;
+      }
+
+      .add-cart-btn {
+        background: #8b5a2b;
+        color: #fff;
+        border-radius: 50px;
+      }
+
+      .add-cart-btn:hover {
+        background: #ccb9b9;
+      }
+
+      .bg-only-fixed {
+        min-height: 80vh;
+        background-image: url("https://bilalmarth7.pk/cdn/shop/files/Beige_Aesthetic_Fashion_Clothing_Collection_Medium_Banner_900_x_600_mm_2f808bd4-a066-4e45-8985-a85cf01a8e26_11zon.webp?v=1768398134&width=1400");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        filter: brightness(0.2);
+
+        margin-top: 10%;
+      }
+
+      .navbar .nav-link {
+        position: relative;
+        transition: color 0.3s ease;
+      }
+
+      /* underline animation */
+      .navbar .nav-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 0; /* ← yahan se line hide rahe gi */
+        height: 2px;
+        background-color: #000;
+        opacity: 0; /* ← default pe bilkul nazar nahi aaye gi */
+        transition: all 0.3s ease;
+      }
+
+      .navbar .nav-link:hover::after {
+        width: 100%;
+        opacity: 1; /* ← hover pe full line show ho gi */
+      }
+
+      .navbar .nav-link:hover {
+        color: #000;
+      }
+      /* ===== DROPDOWN ANIMATION ===== */
+      .dropdown-menu {
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+      }
+
+      .dropdown:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+      .dropdown-menu .dropdown-item {
+        transition: all 0.25s ease;
+      }
+
+      .dropdown-menu .dropdown-item:hover {
+        background-color: #f5f5f5;
+        padding-left: 22px;
+      }
+
+      .service-box {
+        background: #8a541a;
+        color: #fff;
+        padding: 25px 15px;
+        border-radius: 10px;
+        transition: 0.3s;
+      }
+
+      .service-box i {
+        font-size: 22px;
+        margin-bottom: 8px;
+        display: block;
+      }
+
+      .service-box:hover {
+        transform: translateY(-5px);
+      }
+      .marquee-wrapper {
+        overflow: hidden;
+        border-top: 1px solid #ddd;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .marquee {
+        white-space: nowrap;
+        font-size: 48px;
+        font-weight: 700;
+        color: #000;
+        animation: moveText 18s linear infinite;
+      }
+
+      @keyframes moveText {
+        from {
+          transform: translateX(100%);
+        }
+        to {
+          transform: translateX(-100%);
+        }
+      }
+
+      .bm7-footer {
+        background: #8a541a;
+        color: #fff;
+      }
+
+      .footer-logo {
+        max-width: 90px;
+      }
+
+      .footer-title {
+        font-weight: 600;
+        margin-bottom: 15px;
+      }
+
+      .footer-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .footer-list li {
+        margin-bottom: 8px;
+      }
+
+      .footer-list a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s;
+      }
+
+      .footer-list a:hover {
+        color: #ffd28a;
+        padding-left: 6px;
+      }
+
+      .phone {
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .phone:hover {
+        color: #ffd28a;
+      }
+
+      .footer-divider {
+        position: relative;
+      }
+
+      .footer-divider::before {
+        content: "";
+        position: absolute;
+        left: -15px;
+        top: 0;
+        width: 1px;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.3);
+      }
+
+      /* Newsletter */
+      .newsletter-box {
+        display: flex;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 30px;
+        overflow: hidden;
+      }
+
+      .newsletter-box input {
+        flex: 1;
+        border: none;
+        background: transparent;
+        padding: 12px 18px;
+        color: #fff;
+        outline: none;
+      }
+
+      .newsletter-box input::placeholder {
+        color: #ddd;
+      }
+
+      .newsletter-box button {
+        border: none;
+        background: #fff;
+        color: #000;
+        padding: 0 18px;
+        transition: 0.3s;
+      }
+
+      .newsletter-box button:hover {
+        background: #000;
+        color: #fff;
+      }
+
+      /* Social Icons */
+      .footer-social a {
+        color: #fff;
+        font-size: 18px;
+        margin-right: 12px;
+        display: inline-block;
+        transition: 0.3s;
+      }
+
+      .footer-social a:hover {
+        transform: translateY(-4px) scale(1.1);
+        color: #ffd28a;
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        background: #25d366;
+        color: #fff;
+        font-size: 26px;
+        padding: 10px 14px;
+        border-radius: 60%;
+        z-index: 999;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-brown text-white text-center py-1 small fw-bold mt-2">
+      🔥USE CODE #BILALMARTH7.PK-GET EXTRA DISCOUNT!
+    </div>
+
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold" href="./index.html">
+          <img
+            width="80px"
+            src="https://bilalmarth7.pk/cdn/shop/files/WhatsApp_Image_2025-04-23_at_5.52.15_PM.jpg?v=1746291743&width=85"
+            alt="logo"
+          />
+        </a>
+
+        <!-- Toggle -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menu -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+            <!-- Dropdown -->
+            <li class="nav-item dropdown fw-bold">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Wash & Wear
+              </a>
+
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./devine.html"
+                    >Divine</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./desire.html"
+                    >Desire</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./supreme.html"
+                    >Supreme</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./four-season.html"
+                    >Four seasons</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./wrinkle.html"
+                    >Tresure wrinkle free</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <!-- Normal Link -->
+            <li class="nav-item fw-bold">
+              <a class="nav-link" href="./boski.html">Boski</a>
+            </li>
+
+            <!-- Dropdown -->
+            <li class="nav-item dropdown fw-bold">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Lattha
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./strom.html"
+                    >Thundar Storm</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./classic.html"
+                    >Classic Lattha</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <!-- Dropdown -->
+            <li class="nav-item dropdown fw-bold">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Cotton
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./polo.html"
+                    >Polo Cotton</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./giza.html"
+                    >Egyptian Giza</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./soft.html"
+                    >Signature soft Cotton</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <!-- Dropdown -->
+            <li class="nav-item dropdown fw-bold">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                Wallets
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./dollar.html"
+                    >Dollar size</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./long.html"
+                    >Long Wallet</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item fw-semibold" href="./pocket.html"
+                    >Pocket Wallet</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <!-- No dropdown -->
+            <li class="nav-item fw-bold">
+              <a class="nav-link" href="./perfume.html">Perfume</a>
+            </li>
+
+            <!-- No dropdown -->
+            <li class="nav-item fw-bold">
+              <a class="nav-link" href="./shawal.html">SHAWLS</a>
+            </li>
+          </ul>
+
+          <!-- Icons -->
+          <div class="d-flex gap-3 fs-4">
+            <a href="#" class="text-dark"><i class="bi bi-search"></i></a>
+            <a href="#" class="text-dark"><i class="bi bi-person"></i></a>
+            <a
+              class="text-dark position-relative"
+              data-bs-toggle="offcanvas"
+              href="#cartCanvas"
+            >
+              <i class="bi bi-bag fs-4"></i>
+
+              <span
+                id="cart-count"
+                class="badge bg-danger position-absolute top-0 start-100 translate-middle"
+              >
+                0
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartCanvas">
+      <div class="offcanvas-header">
+        <h5>Your Cart</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul id="cart-items" class="list-group mb-3"></ul>
+        <h6>Total: Rs <span id="cart-total">0</span></h6>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <h1 class="pt-5 fw-bold fs-1">Signature Soft Cotton</h1>
+      </div>
+    </div>
+
+    <div class="container-fluid text-center pt-5">
+      <i style="font-size: 60px" class="bi bi-emoji-frown"></i>
+      <h3 class="fw-bold">Sorry, there are no products in this collection.</h3>
+      <button type="button" class="btn btn-outline-success mt-3">
+        Continue Shopping
+      </button>
+    </div>
+
+    <section class="bg-only-fixed"></section>
+
+    <section class="py-5 bg-white">
+      <div class="container-fluid px-4">
+        <!-- Heading + Arrows -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h3 class="fw-bold mb-0 fs-2">Recently Viewed</h3>
+
+          <div>
+            <button
+              class="btn btn-outline-secondary rounded-circle me-2"
+              data-bs-target="#collectionCarousel"
+              data-bs-slide="prev"
+            >
+              ❮
+            </button>
+            <button
+              class="btn btn-outline-dark rounded-circle"
+              data-bs-target="#collectionCarousel"
+              data-bs-slide="next"
+            >
+              ❯
+            </button>
+          </div>
+        </div>
+
+        <!-- Carousel -->
+        <div id="collectionCarousel" class="carousel slide">
+          <div class="carousel-inner">
+            <!-- SLIDE 1 -->
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/3_91e0f7cb-8c55-4d40-8e74-70ac5bd4bf62_2_11zon.webp?v=1768040453&width=1080"
+                      alt=""
+                    />
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <span class="fw-semibold" style="color: #ff0550"
+                        >RS.4,499.00</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/3_b4bb7c72-c2eb-4b05-859b-3a46f5f3fe0d.webp?v=1754061201&width=1080"
+                      alt=""
+                    />
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <span class="fw-semibold" style="color: #ff0550"
+                        >4,499.00</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/3_1545def7-8610-4a60-920b-4ed815955d13_2_11zon.webp?v=1768041983&width=900"
+                      alt=""
+                    />
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <div style="color: #ff0550" class="price fw-semibold">
+                        <span class="text-decoration-line-through text-muted"
+                          >4,999.00</span
+                        >
+                        4,449.00
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/3_d1fb0b27-fe9e-4cf1-8428-cc8ee94bcd8b_2_11zon.webp?v=1768040736&width=1080"
+                      alt=""
+                    />
+
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <span class="fw-semibold" style="color: #ff0550"
+                        >4,499.00</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SLIDE 2 -->
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/1_11zon_345d6161-2193-45fb-844f-4fecaecc77b4.webp?v=1768384098&width=1080"
+                      alt=""
+                    />
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <span class="fw-semibold" style="color: #ff0550"
+                        >4,499.00</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/2_ca07cb97-0938-42c5-8dac-40d983baff94_3_11zon_3_11zon.webp?v=1768199555&width=1080"
+                      alt=""
+                    />
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <div style="color: #ff0550" class="price fw-semibold">
+                        <span class="text-decoration-line-through text-muted"
+                          >4,999.00</span
+                        >
+                        4,449.00
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/8_0fa81ac5-85fa-496d-ba19-1cecfe836efc_3_11zon_3_11zon.webp?v=1768199851&width=1080"
+                      alt=""
+                    />
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <div style="color: #ff0550" class="price fw-semibold">
+                        <span class="text-decoration-line-through text-muted"
+                          >8,999.00</span
+                        >
+                        6,449.00
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-3">
+                  <div class="collection-card">
+                    <img
+                      src="https://bilalmarth7.pk/cdn/shop/files/2_11zon_2e0ec448-dced-47c4-a32d-a1247d5d04dc.webp?v=1768029798&width=1080"
+                      alt=""
+                    />
+                    <div class="card-text">
+                      <h5 class="fw-bold">Bilal Marth 7</h5>
+                      <h6 class="fw-bold">Supreme Wash & Wear By BM7</h6>
+                      <div style="color: #ff0550" class="price fw-semibold">
+                        <span class="text-decoration-line-through text-muted"
+                          >7,999.00</span
+                        >
+                        5,449.00
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-3 text-center">
+          <div class="col-md-3 col-6">
+            <div class="service-box">
+              <i class="bi bi-headset"></i>
+              <h6>Customer Service</h6>
+              <p>We’re Here When You Need Us</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <div class="service-box">
+              <i class="bi bi-truck"></i>
+              <h6>Fast Shipping</h6>
+              <p>Get Fast Shipping Orders</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <div class="service-box">
+              <i class="bi bi-clock"></i>
+              <h6>24/7 Service</h6>
+              <p>Available For Your Query</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <div class="service-box">
+              <i class="bi bi-shield-check"></i>
+              <h6>Secure Payment</h6>
+              <p>Your Payment Info Is Safe</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrapper">
+      <div class="marquee">
+        Fast Shipping • Fast Shipping • Fast Shipping • Fast Shipping • Fast
+        Shipping •
+      </div>
+    </div>
+
+    <footer class="bm7-footer py-5">
+      <div class="container">
+        <div class="row">
+          <!-- Logo + Contact -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <img
+              src="https://bilalmarth7.pk/cdn/shop/files/BM7-Golden-logo.png?v=1750867741&width=129"
+              class="footer-logo mb-4"
+              alt="logo"
+            />
+
+            <h6 class="footer-title mt-4 fs-4">Contact Us</h6>
+            <p class="footer-link phone">+92 325 0123455</p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="footer-title">Quick links</h6>
+            <ul class="footer-list fw-bold">
+              <li><a href="#">Wash & Wear</a></li>
+              <li><a href="#">Boski</a></li>
+              <li><a href="#">Lattha</a></li>
+              <li><a href="#">Cotton</a></li>
+              <li><a href="#">Wallets</a></li>
+              <li><a href="#">Perfume</a></li>
+              <li><a href="#">Shawls</a></li>
+            </ul>
+          </div>
+
+          <!-- Information -->
+          <div class="col-lg-3 col-md-6 mb-4 footer-divider">
+            <h6 class="footer-title">Information</h6>
+            <ul class="footer-list fw-bold">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Refund & Returns Policy</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">About Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="footer-title">Stay with our weekly newsletter</h6>
+
+            <div class="newsletter-box mt-3">
+              <input type="email" placeholder="Enter your email" />
+              <button><i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="footer-social mt-4">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-youtube"></i></a>
+              <a href="#"><i class="bi bi-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="https://wa.me/923250123455" class="whatsapp-float" target="_blank">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script>
+      let cart = [];
+
+      const cartCount = document.getElementById("cart-count");
+      const cartItems = document.getElementById("cart-items");
+      const cartTotal = document.getElementById("cart-total");
+
+      document.querySelectorAll(".add-cart").forEach((btn) => {
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+
+          const name = this.dataset.name;
+          const price = parseInt(this.dataset.price);
+
+          const existing = cart.find((item) => item.name === name);
+
+          if (existing) {
+            existing.qty++;
+          } else {
+            cart.push({ name, price, qty: 1 });
+          }
+
+          updateCart();
+        });
+      });
+
+      function updateCart() {
+        cartItems.innerHTML = "";
+        let total = 0;
+
+        cart.forEach((item, index) => {
+          total += item.price * item.qty;
+
+          cartItems.innerHTML += `
+      <li class="list-group-item">
+        <div class="d-flex justify-content-between align-items-center">
+          <strong>${item.name}</strong>
+          <button class="btn btn-sm btn-danger" onclick="removeItem(${index})">×</button>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mt-2">
+          <div class="qty-box">
+            <button class="btn btn-sm btn-outline-secondary" onclick="changeQty(${index}, -1)">−</button>
+            <span class="mx-2">${item.qty}</span>
+            <button class="btn btn-sm btn-outline-secondary" onclick="changeQty(${index}, 1)">+</button>
+          </div>
+          <span>Rs ${item.price * item.qty}</span>
+        </div>
+      </li>
+    `;
+        });
+
+        cartCount.innerText = cart.reduce((sum, i) => sum + i.qty, 0);
+        cartTotal.innerText = total;
+      }
+
+      function changeQty(index, value) {
+        cart[index].qty += value;
+
+        if (cart[index].qty <= 0) {
+          cart.splice(index, 1);
+        }
+
+        updateCart();
+      }
+
+      function removeItem(index) {
+        cart.splice(index, 1);
+        updateCart();
+      }
+    </script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
